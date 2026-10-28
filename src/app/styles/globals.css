@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme {
+  --color-accent: #f77429;
+  --content-width: 1366px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Font roles: components use these names, never the font names directly */
+  --font-sans: var(--font-lato);
+  --font-display: var(--font-nunito);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+}
+
+@utility wrapper {
+  --gutter: 1rem;
+  width: min(100% - 2 * var(--gutter), var(--content-width));
+  margin-inline: auto;
+}
