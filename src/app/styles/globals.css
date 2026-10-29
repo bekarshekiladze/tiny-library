@@ -19,12 +19,12 @@
   --font-display: var(--font-nunito);
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 @layer base {
   h1,
@@ -42,9 +42,13 @@
 }
 
 @utility wrapper {
-  --gutter: 1rem;
+  --gutter: 1.25rem;
   width: min(100% - 2 * var(--gutter), var(--content-width));
   margin-inline: auto;
+
+  @variant lg {
+    --gutter: 2.5rem;
+  }
 }
 
 @utility title-label {
