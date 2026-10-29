@@ -46,3 +46,11 @@
   width: min(100% - 2 * var(--gutter), var(--content-width));
   margin-inline: auto;
 }
+
+@utility title-label {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
