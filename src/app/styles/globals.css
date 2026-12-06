@@ -2,7 +2,10 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1e1e1e;
+  --light-grey: #dddddd;
+  --muted: #606060;
+  --accent: #f77429;
 }
 
 @theme {
@@ -13,7 +16,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-light-gray: var(--light-grey);
   /* Font roles: components use these names, never the font names directly */
   --font-sans: var(--font-lato);
   --font-display: var(--font-nunito);
@@ -33,11 +38,12 @@
   h4,
   h5,
   h6 {
-    font-family: var(--font-display);
+    font-family: var(--font-sans);
   }
   body {
     background: var(--background);
     color: var(--foreground);
+    font-family: var(--font-display);
   }
 }
 
@@ -57,4 +63,11 @@
   line-height: 1;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+
+@utility scrollbar-hide {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }

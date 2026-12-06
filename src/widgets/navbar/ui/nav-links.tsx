@@ -4,10 +4,22 @@ import { ROUTES } from "@/shared/config/routes";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const NAV_LINKS = [
+type NavLink = {
+  href: string;
+  label: string;
+  subLinks?: { href: string; label: string };
+};
+
+const NAV_LINKS: NavLink[] = [
   { href: ROUTES.books, label: "books" },
-  { href: ROUTES.about, label: "about" },
+  {
+    href: ROUTES.about,
+    label: "about",
+    subLinks: { href: ROUTES.contact, label: "contact" },
+  },
 ];
+
+// const isInSection  = ({href})
 
 export const NavLinks = () => {
   const pathname = usePathname();

@@ -13,7 +13,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${lato.variable} ${nunitoSans.variable} h-full antialiased`}
     >
-      <body className="flex flex-col min-h-full">{children}</body>
+      <body className="flex flex-col min-h-full text-foreground">{children}</body>
     </html>
   );
 }
