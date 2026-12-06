@@ -3,6 +3,7 @@ import Image from "next/image";
 import heroImage from "@public/images/hero-image.webp";
 import Link from "next/link";
 import { ROUTES } from "@/shared/config";
+import { buttonStyles } from "@/shared/ui";
 
 export const HomePage = () => {
   return (
@@ -28,7 +29,7 @@ export const HomePage = () => {
         {/* cta */}
         <Link
           href={ROUTES.books}
-          className="p-3 border-2 font-semibold text-[20px] uppercase leading-none"
+          className={buttonStyles({ variant: "outline" })}
         >
           Browse BOOKS
         </Link>

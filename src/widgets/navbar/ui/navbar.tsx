@@ -6,7 +6,7 @@ import Image from "next/image";
 export const NavBar = ({ className }: { className?: string }) => {
   return (
     <header
-      className={`wrapper h-18.25 flex items-center  lg:gap-1.5 lg:h-35.5 ${className}`}
+      className={`h-18.25 flex items-center  lg:gap-1.5 lg:h-35.5 ${className}`}
     >
       <Link href={"/"}>
         <Image

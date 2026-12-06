@@ -6,9 +6,9 @@ export default function CleanLayout({
   children: React.ReactNode;
 }) {
   return (
-    <>
-      <NavBar className="max-md:hidden wrapper" />
-      <main className="wrapper">{children}</main>
-    </>
+    <div className="wrapper">
+      <NavBar className="max-md:hidden" />
+      <main>{children}</main>
+    </div>
   );
 }
