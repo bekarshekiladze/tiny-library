@@ -141,14 +141,14 @@ export const AboutPage = () => {
         </p>
       </section>
 
-      <div className="max-lg:hidden mx-auto">
+      <footer className="max-lg:hidden mx-auto">
         <Image
           src={logo}
           alt=""
           sizes="254px"
           className="w-63.5 h-50 object-cover"
         />
-      </div>
+      </footer>
     </div>
   );
 };
