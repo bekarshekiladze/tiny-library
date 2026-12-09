@@ -52,7 +52,7 @@ export const AboutPage = () => {
       </section>
 
       {/* Separator */}
-      <Separator className="my-0" />
+      <Separator className="my-0" bleed/>
 
       {/* Benefits section */}
       <section className="flex lg:flex-row flex-col gap-12 px-5">
@@ -116,7 +116,7 @@ export const AboutPage = () => {
       </section>
 
       {/* Separator */}
-      <Separator className="my-0" />
+      <Separator className="my-0" bleed/>
 
       {/* vision section */}
       <section className="flex flex-col gap-y-5 lg:gap-y-4.5 mx-auto p-5 max-w-200">
@@ -141,14 +141,14 @@ export const AboutPage = () => {
         </p>
       </section>
 
-      <div className="max-lg:hidden mx-auto">
+      <footer className="max-lg:hidden mx-auto">
         <Image
           src={logo}
           alt=""
           sizes="254px"
           className="w-63.5 h-50 object-cover"
         />
-      </div>
+      </footer>
     </div>
   );
 };
