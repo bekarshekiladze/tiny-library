@@ -1,1 +1,1 @@
-export * from "./ui/books-category-page";
+export { BooksCategoryPage } from "./ui/books-category-page";

@@ -1,1 +1,1 @@
-export { BooksCategoryPage } from "@/pages/books-category";
+export { BooksCategoryPage as default } from "@/pages/books-category";
