@@ -1,5 +1,6 @@
 import { getBooks } from "@/entities/book";
 import { getCategoryBySlug } from "@/entities/book-categories";
+import { BookSearch } from "@/features/book-search";
 import { BooksGrid } from "@/widgets/books-grid/ui/books-grid";
 
 type BookCategoryPageProps = {
@@ -21,8 +22,9 @@ export const BooksCategoryPage = async ({
 
   return (
     <div className="space-y-3">
-      <section className="py-5">
+      <section className="flex justify-between py-5">
         <h1 className="font-bold text-[32px] leading-none">Books</h1>
+        <BookSearch query={query} />
       </section>
       <BooksGrid books={books} />
     </div>
